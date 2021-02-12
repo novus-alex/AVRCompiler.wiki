@@ -2,4 +2,4 @@
 
 * [Home][home]
 
-[home]: https://github.com/AVRCompiler/wiki/Home
+[home]: https://github.com/novus-alex/AVRCompiler/wiki/Home
